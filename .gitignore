@@ -12,3 +12,6 @@ Legacy/
 
 # Launch drafts (kept local until published)
 launch/
+
+# Serena code-intelligence metadata (local tool state)
+.serena/
